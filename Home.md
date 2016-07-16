@@ -5,7 +5,8 @@ Elasticwatch-js is a nifty node tool that queries an elasticsearch database and 
 
 This allows to create intelligent alarming setups based on your Elasticsearch data, no matter if it's gathered from infrastructure monitoring, RUM data, ecommerce KPIs or anything else. No other tools needed, if set up as a cronjob.
 
-* [Getting Started](Getting_Started)
+* [Getting Started](Example_Usage)
 * [Configuration](Configuration)
-
+* [Validators](Validators)
+* [Reporters](Reporters)
 
