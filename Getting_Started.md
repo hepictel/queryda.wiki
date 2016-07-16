@@ -2,7 +2,7 @@
 
 First clone the git repository and install the dependencies.
 ```
-git clone https://github.com/lmangani/elasticwatch-js.git
+git clone https://github.com/qxip/elasticwatch-js.git
 cd elasticwatch-js
 npm install
 ```
