@@ -1,9 +1,10 @@
-<img src="http://i.imgur.com/Od8dRGq.gif" width=260>
-# elasticwatch-js
+# queryda 
 
-Elasticwatch-js is a nifty node tool that queries an elasticsearch database and compares the results to a given expectation. If the results don't match the expectation a reporter is notified and can perform any kind of action (e.g. heat up the coffeemaker via IFTTT before sending an email to your dev team).
+<img width=150 src="https://user-images.githubusercontent.com/1423657/34464911-076e9432-ee96-11e7-8c0c-0d893eef2429.png"/>
 
-This allows to create intelligent alarming setups based on your Elasticsearch data, no matter if it's gathered from infrastructure monitoring, RUM data, ecommerce KPIs or anything else. No other tools needed, if set up as a cronjob.
+
+**Queryda** loves your data as much as you do! Designed for lightweight, intelligent alarming, it will execute and _"watch"_ **Elasticsearch** and **Cassandra** queries via ```workers```, comparing their results to one or more given expectations via a pipeline of ```validators```. When query results does not match the expectations, a ```reporter``` is notified and can perform any kind of action _(e.g. heat up the coffeemaker via IFTTT before sending an email to your dev team)_.
+
 
 * [Getting Started](Example-Usage)
 * [Configuration](Configuration)
